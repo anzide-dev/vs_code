@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>hello</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+         <h1>Mon Premier Formulaire HTML5</h1>
+
+        <fieldset>
+            
+            <form>
+                <fieldset>
+                    <legend>Vos coordonnees</legend>
+
+                    <label for="nom">Nom* </label>
+                    <input type = "text" id="nom" placeholder="votre nom" maxlength="6"><br>
+
+                    <label for="prenom">Prnom* </label>
+                    <input type="text" id="prenom" placeholder="votre prenom"><br>
+
+                    <label for="date">Date de naissance* </label>
+                    <input type="date" id="date"><br>
+
+                    <label for="mail">Mail* </label>
+                    <input type="password" id="mail" placeholder="votre mail" y><br>
+
+                    <label for="site">Votre site* </label>
+                    <input type="url" id="site" placeholder="http://www."><br>
+
+                    <label for="code">Code* </label>
+                    <input type="text" id="code"><br>
+
+                    <input type="radio" name="sexe">Homme<br>
+                    <input type="radio" name="sexe">Femme<br>
+
+                    <select name="pays">
+                        <option>Palastine</option>
+                        <option>Morocco</option>
+                        <option>Algeria</option>
+                    </select>
+
+                </fieldset>
+            </form>
+                
+
+            <!-- Vos gouts -->
+            <form>
+                <fieldset>
+                    <legend>Vos gouts</legend>
+
+                    <input type="checkbox" name="gout" id="Pommes">
+                    <label for="Pommes">Pommes</label><br>
+
+                    <input type="checkbox" name="gout" id="Poires">
+                    <label for="Poires">Poire</label><br>
+
+                    <input type="checkbox" name="gout" id="Scoubidous">
+                    <label for="Scoubidous">Scoubidous</label><br>
+
+                    <textarea name="msg" cols="80" rows="5" placeholder="Decrivez vos gouts en detail ..."></textarea>
+
+                </fieldset>
+            </form>
+            
+            <!-- Envoyer nous votre photo-->
+            <form>
+                <fieldset>
+                    <legend>Envoyer nous votre photo</legend>
+
+                    <input type="file"><br>
+
+                    <input type="reset" id="reset" value="Effacer">
+
+                    <input type="submit" id="send" value="Envoyer">
+
+                </fieldset>
+            </form>
+        </fieldset>
+       
+    </body>
+
+</html>

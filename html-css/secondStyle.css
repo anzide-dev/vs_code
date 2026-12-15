@@ -1,0 +1,25 @@
+.orbit {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  animation: spin 4s linear infinite;
+  
+  background-color: black;
+}
+
+.planet {
+  width: 30px;
+  height: 30px;
+  background: royalblue;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: -15px; /* نصف عرضه ليكون في المنتصف */
+}
+
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
