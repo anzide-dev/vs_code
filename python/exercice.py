@@ -54,11 +54,19 @@ i = 1
 
 # remplir le tableau
 while i <= size:
+    value = input(f"Saisir un nombre {i} : ").strip()
+
+    # user not entre any value
+    if not value :
+        print("Nombre est obligatoire !")
+        continue
+
     try :
-        num.append(int(input(f"Saisir un nombre {i} : ")))
+        num.append(int(value))
         i += 1
-    except :
+    except ValueError :
         print("! Le nombre doit etre Integer ")
+
 
 # max,min est le premier nombre 
 max = num[0]
